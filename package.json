@@ -1,7 +1,7 @@
 {
   "name": "dsh-ui-muyu",
   "description": "一个赛博木鱼：可拖拽、点击敲击、累积功德的 Web 悬浮小摆件",
-  "version": "0.1.6",
+  "version": "0.1.7",
   "packageManager": "pnpm@11.7.0",
   "publishConfig": {
     "access": "public"
@@ -12,7 +12,7 @@
   },
   "homepage": "https://github.com/TongY1n/ui-muyu#readme",
   "engines": {
-    "dsh": ">=0.2.1-alpha.2 <0.3.0"
+    "dsh": "^0.3.0-alpha.1"
   },
   "type": "module",
   "main": "lib/index.js",
@@ -56,33 +56,33 @@
   "license": "MIT",
   "dependencies": {
     "clsx": "^2.0.0",
-    "react": "^18.2.0",
-    "react-dom": "^18.2.0"
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
   },
   "peerDependencies": {
-    "@deepseek-ai/cordis": "~4.0.4 || ~4.0.5 || ~4.0.5-alpha.2 || ~4.0.6-alpha.1",
-    "@deepseek-ai/dsh-client-locale": "^0.2.0-rc.2 || ^0.2.1-alpha.2 || ^0.2.2-alpha.2",
-    "@deepseek-ai/dsh-client-ui-layout": "^0.2.0-rc.2 || ^0.2.1-alpha.2 || ^0.2.2-alpha.2",
-    "@deepseek-ai/dsh-client-ui-slots": "^0.2.0-rc.2 || ^0.2.1-alpha.2 || ^0.2.2-alpha.2",
-    "@deepseek-ai/dsh-client-ui-renderer": "^0.2.0-rc.2 || ^0.2.1-alpha.2 || ^0.2.2-alpha.2"
+    "@deepseek-ai/cordis": "~4.2.0-alpha.4",
+    "@deepseek-ai/dsh-client-locale": "^0.3.0-alpha.1",
+    "@deepseek-ai/dsh-client-ui-layout": "^0.3.0-alpha.1",
+    "@deepseek-ai/dsh-client-ui-slots": "^0.3.0-alpha.1",
+    "@deepseek-ai/dsh-client-ui-renderer": "^0.3.0-alpha.1"
   },
   "devDependencies": {
-    "@deepseek-ai/cordis-plugin-include": "1.0.11-alpha.1",
-    "@deepseek-ai/cordis-plugin-loader": "1.0.7-alpha.1",
-    "@deepseek-ai/cordis": "4.0.6-alpha.1",
-    "@deepseek-ai/dsh-client-locale": "0.2.2-alpha.2",
-    "@deepseek-ai/dsh-client-ui-renderer": "0.2.2-alpha.2",
-    "@deepseek-ai/dsh-client-test-runtime": "0.2.2-alpha.2",
-    "@deepseek-ai/dsh-client-ui-layout": "0.2.2-alpha.2",
-    "@deepseek-ai/dsh-client-ui-slots": "0.2.2-alpha.2",
+    "@deepseek-ai/cordis-plugin-include": "1.2.0-alpha.4",
+    "@deepseek-ai/cordis-plugin-loader": "1.2.0-alpha.4",
+    "@deepseek-ai/cordis": "4.2.0-alpha.4",
+    "@deepseek-ai/dsh-client-locale": "0.3.0-alpha.1",
+    "@deepseek-ai/dsh-client-ui-renderer": "0.3.0-alpha.1",
+    "@deepseek-ai/dsh-client-test-runtime": "0.3.0-alpha.1",
+    "@deepseek-ai/dsh-client-ui-layout": "0.3.0-alpha.1",
+    "@deepseek-ai/dsh-client-ui-slots": "0.3.0-alpha.1",
     "@testing-library/react": "^16.1.0",
     "@types/node": "22.15.21",
-    "@types/react": "~18.3.1",
-    "@types/react-dom": "~18.3.0",
+    "@types/react": "~19.3.0",
+    "@types/react-dom": "~19.3.0",
     "jsdom": "^25.0.1",
     "lightningcss": "1.32.0",
-    "react": "^18.2.0",
-    "react-dom": "^18.2.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
     "tsdown": "0.22.2",
     "typescript": "~5.7.2",
     "vitest": "^4.1.8"

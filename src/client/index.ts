@@ -16,7 +16,7 @@ import type {} from '@deepseek-ai/dsh-client-ui-renderer/client'
 import { Muyu } from './Muyu.tsx'
 import { en, NS, zh, type MuyuKey } from './locales.ts'
 
-declare module '@deepseek-ai/dsh-client-ui-slots' {
+declare module '@deepseek-ai/dsh-client-ui-slots/client' {
   interface LocaleNamespaceMap {
     /** The wooden-fish widget's copy. */
     'muyu': MuyuKey
