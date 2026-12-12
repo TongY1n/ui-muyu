@@ -1,5 +1,10 @@
 # Changelog
 
+## v0.1.7 — 2026-12-12
+
+- 适配 DSH `0.3.0-alpha.1`，更新客户端类型入口、React 19 和 DSH 0.3 开发依赖。
+- 收紧 `engines.dsh` 与客户端 peer 范围，避免把 DSH 0.2 的旧类型入口误报为兼容。
+
 ## v0.1.6 — 2026-11-01
 
 - npm 发布采用 GitHub Actions OIDC 身份认证，并附带构建来源证明（provenance）。

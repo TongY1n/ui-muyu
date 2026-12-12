@@ -8,7 +8,7 @@
  */
 import type { Context as ClientContext } from '@deepseek-ai/cordis';
 import { type MuyuKey } from './locales.ts';
-declare module '@deepseek-ai/dsh-client-ui-slots' {
+declare module '@deepseek-ai/dsh-client-ui-slots/client' {
     interface LocaleNamespaceMap {
         /** The wooden-fish widget's copy. */
         'muyu': MuyuKey;
